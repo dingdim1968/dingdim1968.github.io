@@ -280,6 +280,10 @@ section.block.alt {
   font-size: 16.5px;
 }
 
+.section-head h2 .accent {
+  color: var(--brand);
+}
+
 .grid-3 {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -316,6 +320,59 @@ section.block.alt {
   margin: 0;
   color: var(--muted);
   font-size: 15px;
+}
+
+/* ---------- 운영 매장 안내 ---------- */
+.store-panel {
+  margin-top: 24px;
+  padding: 24px 26px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.store-panel .store-label {
+  margin: 0 0 14px;
+  color: var(--brand);
+  font-weight: 800;
+  font-size: 13.5px;
+  letter-spacing: 0.06em;
+}
+
+.store-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.store-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 15.5px;
+  color: var(--ink);
+}
+
+.store-list .store-tag {
+  flex: 0 0 auto;
+  display: inline-grid;
+  place-items: center;
+  min-width: 40px;
+  height: 28px;
+  padding: 0 9px;
+  border-radius: 999px;
+  background: var(--brand-soft);
+  color: var(--brand-dark);
+  font-size: 12.5px;
+  font-weight: 800;
 }
 
 /* ---------- 상담 안내 ---------- */
@@ -583,7 +640,8 @@ section.block.alt {
   }
 
   .grid-3,
-  .contact-grid {
+  .contact-grid,
+  .store-list {
     grid-template-columns: 1fr;
   }
 
